@@ -3,7 +3,12 @@
 ## Title
 
 Scale and Load Balance Your Architecture
-Author : your name   Reg no : yours   Date :
+
+Author : Avanthykkha A G
+
+Reg no :212224110010
+
+  Date :27/11/26
 
 ---
 
@@ -72,6 +77,14 @@ Describe step-by-step how you performed this experiment in your own words.
 
 ## Output Screenshots 
 
+<img width="1011" height="491" alt="image" src="https://github.com/user-attachments/assets/d9c4dd44-4f08-42e4-bcaf-f69863ebf9f4" />
+
+
+<img width="1003" height="487" alt="image" src="https://github.com/user-attachments/assets/910f4421-438c-4af6-80b9-c8a977f96907" />
+
+
+
+<img width="1018" height="495" alt="image" src="https://github.com/user-attachments/assets/14b8bc2b-739d-4a43-be68-920850466a3e" />
 
 ---
 
